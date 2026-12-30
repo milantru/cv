@@ -179,6 +179,26 @@
             font-size: 15px;
         }
 
+        .work-project {
+            margin: 10px 0;
+            break-inside: avoid;
+        }
+
+        .work-project h3 {
+            font-size: 13px;
+        }
+
+        .work-project h4 {
+            margin: 7px 0 0;
+            font-size: 12px;
+        }
+
+        .work-project p {
+            margin: 3px 0 0;
+            color: #344a61;
+            font-size: 13px;
+        }
+
         .date {
             flex: 0 0 auto;
             color: var(--muted);
@@ -358,6 +378,16 @@
                 font-size: 9pt;
             }
 
+            .work-project {
+                margin: 7px 0;
+            }
+
+            .work-project h3,
+            .work-project h4,
+            .work-project p {
+                font-size: 7.8pt;
+            }
+
             .date,
             .entry p,
             .project p,
@@ -416,12 +446,13 @@
                 <aside>
                     <section class="section">
                         <h2>Technical Skills</h2>
-                        <p class="skill-group"><strong>Backend</strong>C#, .NET, ASP.NET Core, Entity Framework Core, Python</p>
+                        <p class="skill-group"><strong>Backend</strong>C#, .NET, ASP.NET Core, Entity Framework Core, SQL, Python, Kotlin</p>
                         <p class="skill-group"><strong>Databases</strong>SQL Server, MySQL, database design</p>
-                        <p class="skill-group"><strong>Frontend</strong>Blazor, React, TypeScript, JavaScript, HTML, CSS, Bootstrap</p>
-                        <p class="skill-group"><strong>Testing</strong>NUnit, Cypress</p>
-                        <p class="skill-group"><strong>DevOps &amp; Cloud</strong>Docker, CI/CD pipeline (Jenkins)</p>
-                        <p class="skill-group"><strong>Tools</strong>Git, Visual Studio (2022/2026/Code), SSMS, Swagger, Scalar</p>
+                        <p class="skill-group"><strong>Frontend</strong>Blazor, React, TypeScript, JavaScript, Angular, HTML, CSS, Bootstrap</p>
+                        <p class="skill-group"><strong>Testing</strong>NUnit, Cypress, Playwright</p>
+                        <p class="skill-group"><strong>DevOps &amp; Cloud</strong>Azure, Docker, CI/CD pipeline (Jenkins)</p>
+                        <p class="skill-group"><strong>Tools</strong>Git, Jira, Visual Studio (2022/2026/Code), SSMS, Swagger, Scalar</p>
+                        <p class="skill-group"><strong>AI Coding Assistants</strong>GitHub Copilot, Codex</p>
                     </section>
 
                     <section class="section">
@@ -450,8 +481,21 @@
                                 <h3>Software Developer</h3>
                                 <time class="date" datetime="2025-01">Jan 2025 – Present</time>
                             </div>
-                            <p>Worked on an internal information system and currently developing a banking process.</p>
-                            <p>C#, .NET Framework / Core, ASP.NET Core, TypeScript, Angular, MS SQL, NUnit, Cypress.</p>
+                            <p><strong>Amdocs (formerly Profinit)</strong></p>
+                            <div class="work-project">
+                                <h3>Profinit Internal System</h3>
+                                <p>Maintained Profinit's internal system, which included reporting features and other functionality.</p>
+                            </div>
+                            <div class="work-project">
+                                <h3>Client Projects: Česká spořitelna</h3>
+                                <h4>Digital Loan Questionnaire</h4>
+                                <p>Primarily frontend development in SmartCase using TypeScript.</p>
+                                <h4>Anti-Fraud System Replacement</h4>
+                                <p>Team lead for one component. Worked with business stakeholders on process design and
+                                    estimates, and assigned and managed Jira tasks for the team and myself. Also developed
+                                    the SmartCase frontend and Kotlin backend, and adjusted deployment configurations
+                                    across multiple environments.</p>
+                            </div>
                         </div>
                     </section>
 
@@ -516,12 +560,13 @@
                 <aside>
                     <section class="section">
                         <h2>Technické zručnosti</h2>
-                        <p class="skill-group"><strong>Backend</strong>C#, .NET, ASP.NET Core, Entity Framework Core, Python</p>
+                        <p class="skill-group"><strong>Backend</strong>C#, .NET, ASP.NET Core, Entity Framework Core, SQL, Python, Kotlin</p>
                         <p class="skill-group"><strong>Databázy</strong>SQL Server, MySQL, návrh databáz</p>
-                        <p class="skill-group"><strong>Frontend</strong>Blazor, React, TypeScript, JavaScript, HTML, CSS, Bootstrap</p>
-                        <p class="skill-group"><strong>Testovanie</strong>NUnit, Cypress</p>
-                        <p class="skill-group"><strong>DevOps a cloud</strong>Docker, CI/CD pipeline (Jenkins)</p>
-                        <p class="skill-group"><strong>Nástroje</strong>Git, Visual Studio (2022/2026/Code), SSMS, Swagger, Scalar</p>
+                        <p class="skill-group"><strong>Frontend</strong>Blazor, React, TypeScript, JavaScript, Angular, HTML, CSS, Bootstrap</p>
+                        <p class="skill-group"><strong>Testovanie</strong>NUnit, Cypress, Playwright</p>
+                        <p class="skill-group"><strong>DevOps a cloud</strong>Azure, Docker, CI/CD pipeline (Jenkins)</p>
+                        <p class="skill-group"><strong>Nástroje</strong>Git, Jira, Visual Studio (2022/2026/Code), SSMS, Swagger, Scalar</p>
+                        <p class="skill-group"><strong>AI asistenti pri programovaní</strong>GitHub Copilot, Codex</p>
                     </section>
 
                     <section class="section">
@@ -550,8 +595,21 @@
                                 <h3>Software Developer</h3>
                                 <time class="date" datetime="2025-01">Jan 2025 – súčasnosť</time>
                             </div>
-                            <p>Pracoval som na internom informačnom systéme a aktuálne sa podieľam na vývoji bankového procesu.</p>
-                            <p>C#, .NET Framework / Core, ASP.NET Core, TypeScript, Angular, MS SQL, NUnit, Cypress.</p>
+                            <p><strong>Amdocs (predtým Profinit)</strong></p>
+                            <div class="work-project">
+                                <h3>Interný systém spoločnosti Profinit</h3>
+                                <p>Udržiaval som interný systém Profinitu, ktorý obsahoval funkcionalitu pre výkazy aj ďalšie funkcie.</p>
+                            </div>
+                            <div class="work-project">
+                                <h3>Projekty pre klienta Česká spořitelna</h3>
+                                <h4>Digitalizácia úverového dotazníka</h4>
+                                <p>Pracoval som prevažne na frontendovej časti v SmartCase (TypeScript).</p>
+                                <h4>Náhrada systému na odhaľovanie podvodov</h4>
+                                <p>Viedol som tím pre jednu časť projektu. S biznisom som navrhoval proces a pripravoval
+                                    odhady, zadával a koordinoval úlohy v Jire pre tím aj seba. Zároveň som vyvíjal
+                                    frontend v SmartCase a backend v Kotline a upravoval konfiguráciu nasadzovania
+                                    pre viaceré prostredia.</p>
+                            </div>
                         </div>
                     </section>
 
