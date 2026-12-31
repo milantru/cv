@@ -75,6 +75,7 @@
         }
 
         .print-button {
+            min-width: 190px;
             background: var(--accent) !important;
             color: var(--paper) !important;
         }
@@ -658,6 +659,7 @@
             en: document.getElementById("cv-en"),
             sk: document.getElementById("cv-sk")
         };
+        const printButton = document.getElementById("print-cv");
 
         languageButtons.forEach((button) => {
             button.addEventListener("click", () => {
@@ -670,10 +672,11 @@
                 });
                 document.documentElement.lang = language;
                 document.title = language === "sk" ? "Milan Truchan | Životopis" : "Milan Truchan | CV";
+                printButton.textContent = language === "sk" ? "Tlačiť / Uložiť ako PDF" : "Print / Save as PDF";
             });
         });
 
-        document.getElementById("print-cv").addEventListener("click", () => window.print());
+        printButton.addEventListener("click", () => window.print());
     </script>
 </body>
 
